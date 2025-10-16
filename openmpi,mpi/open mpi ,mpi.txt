@@ -1,0 +1,16 @@
+for open mpi,
+1.sudo apt update
+2.sudo apt install openmpi-bin openmpi-common libopenmpi-dev
+3.using nano to create file,
+for example, nano sum.c
+4.source sum.c
+5.mpircc sum.c -o sum.out
+6.mpirun np-4 ./sum.out
+
+
+for mpi
+1.sudo apt update
+2.sudo apt-get install libomp-dev
+3.nano filename
+4.gcc -fopenmp -O2 sumandmax.cpp - o sumandmax.out
+5.OMP_NUM_THREADS=4 ./sumandmax.out

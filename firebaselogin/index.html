@@ -1,0 +1,57 @@
+<!-- npx serve
+hosting : 
+npm install -g firebase-tools -->
+<!-- firebase login
+firebase init 
+firebase deploy
+if error: npm config get prefix
+copy and paste to PATH in environment variables
+reopen terminal and try again -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Firebase Login</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin-top: 50px;
+    }
+    input {
+      display: block;
+      margin: 10px auto;
+      padding: 10px;
+      width: 250px;
+    }
+    button {
+      padding: 10px 20px;
+      margin: 10px;
+      cursor: pointer;
+    }
+    #message {
+      color: green;
+      font-weight: bold;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <h2>Firebase Authentication Demo</h2>
+
+  <input type="text" id="name" placeholder="Name" />
+  <input type="email" id="email" placeholder="Email" />
+  <input type="password" id="password" placeholder="Password" />
+
+  <button id="registerBtn">Register</button>
+  <button id="loginBtn">Login</button>
+  <button id="googleBtn">Sign in with Google</button>
+
+  <p id="message"></p>
+
+  <!-- Link your Firebase code -->
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
